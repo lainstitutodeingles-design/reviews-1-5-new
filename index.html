@@ -72,7 +72,7 @@
 
 <div class="wrap">
   <header class="hero">
-    <div class="kicker">English · A1 · Examen final (1 intento)</div>
+    <div class="kicker">English · A1 · Examen final (1 intento) · v6</div>
     <h1>Examen final — 100 preguntas</h1>
     <p class="lede">Completá tu nombre y respondé las 100 preguntas (20 por unidad). Tenés <b>un solo intento</b>: al tocar <b>Finalizar y enviar</b>, el examen se cierra y el resultado le llega a tu profe.</p>
   </header>
@@ -277,7 +277,7 @@ function showAlready(when){
   document.getElementById('app').innerHTML =
     `<div class="done" style="border-color:var(--coral)"><div class="ic">🔒</div><h2>Ya hiciste este examen</h2>`+
     `<p>Se registró tu entrega${when?` el <b>${when}</b>`:''}.</p><p>Este examen es de un solo intento.</p>`+
-    (hasRep?`<p><button class="btn" id="pdfbtn" style="background:var(--accent);color:#fff;margin-top:12px">Descargar examen en PDF 📄</button></p><p style="margin-top:8px">Podés descargar tu examen con las respuestas correctas para controlar.</p>`:'')+
+    (hasRep?`<p><button class="btn" id="pdfbtn" style="background:var(--accent);color:#fff;margin-top:12px">Descargar examen en PDF 📄</button></p><p style="margin-top:8px">Podés descargar tu examen con las respuestas correctas para controlar.</p>`:`<p style="margin-top:12px;color:var(--muted)">El PDF para descargar queda disponible en el mismo celular donde rendiste.</p>`)+
     `</div>`;
   document.getElementById('bar').style.display='none';
   document.getElementById('warn').style.display='none';
